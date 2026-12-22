@@ -17,13 +17,13 @@ members:
      image: Siddhant Soni.png
      link:
      project_title: Using Deep Learning for Ultrafast Transient Absorption Spectroscopy Data Analysis
-  - name: Niharika Pradhan
-       title: Ph.D. Student
-       affiliation: CIDCT, IIT Kharagpur
-       image: Niharika Pradhan.png
-       link:
-       project_title: Time-resolved Spectroscopy and Spintronics
-  - name: Sougata De
+   - name: Niharika Pradhan
+     title: Ph.D. Student
+     affiliation: CIDCT, IIT Kharagpur
+     image: Niharika Pradhan.png
+     link:
+     project_title: Time-resolved Spectroscopy and Spintronics
+   - name: Sougata De
      title: Research Intern
      affiliation: M.Sc., Physics, IIT Madras
      image: Sougata De.png
